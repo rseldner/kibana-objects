@@ -10,6 +10,7 @@ Just a place to toss saved searches, visualizations, alerts, etc...
 |kibana_analytics_field_usage.ndjson|Kibana Analytics Field Usage|data view and example dashboard field usage per saved object [source gist](https://gist.github.com/rseldner/ce239132959946888e790818104a5da8). see [kibana_analytics_field_usage.md](https://github.com/rseldner/kibana-objects/blob/main/kibana_analytics_field_usage.md) for details.  |8.19+|
 |ece_disk_io_dashboard.ndjson|ECE Disk IO Dashboard v0.5|Allocator disk I/O (`system.diskio.iostat.*`, CPU iowait, load) from the ECE logging-and-metrics cluster, split per `agent.hostname`. Legacy line visualizations with a single threshold line each; Lens conversion and revised warning/critical thresholds still pending. Import, then open "ECE - Disk IO Dashboard v0.5". [source gist](https://gist.github.com/rseldner/870f52515fd41eb8838f50caa3842158)|7.17 (ECE 3.7.3 L&M); untested on ECE 3.8+ / 8.x|
 |ece_disk_io_dashboard_lens.ndjson|ECE Disk IO Dashboard v0.6 (Lens)|Lens version of the v0.5 dashboard above: 13 Lens charts, same layout, warning and critical reference lines (proposed ECE allocator thresholds), updated threshold table. Legacy input controls and markdown panels unchanged. Import, then open "ECE - Disk IO Dashboard v0.6 (Lens)". Needs `system.diskio.iostat.*` collected by Metricbeat. [source gist](https://gist.github.com/rseldner/870f52515fd41eb8838f50caa3842158)|8.19.23 (imported and rendered with synthetic data)|
+|api_keys_security_index.ndjson|API Keys from the `.security` index (KB [Option 2](https://support.elastic.co/knowledge/31b8fa98))|Data view on `.security` (`creation_time`), saved search "API Keys (.security)" and dashboard "API Keys - state from .security". Adds runtime fields `key_status` (active / active (no expiry) / expired / invalidated) and `days_until_expiry`, and hides `api_key_hash`. **Unsupported workaround:** `.security` is an internal system index. Needs `read` + `view_index_metadata` on `.security` with `allow_restricted_indices: true`. Dashboard time range is the last 5 years because `creation_time` is the time field.|8.19.23 (superuser and a least-privilege role)|
 
 # Screenshots
 
@@ -50,5 +51,14 @@ ECE Disk IO Dashboard v0.6 (Lens) (synthetic data, Kibana 8.19.23)
       </summary>
 
 ![ECE Disk IO Dashboard v0.6 (Lens)](images/ece_disk_io_dashboard_lens.png)
+
+</details>
+
+<details>
+  <summary>
+API Keys from the .security index
+      </summary>
+
+![API Keys dashboard](images/api_keys_security_index.png)
 
 </details>
