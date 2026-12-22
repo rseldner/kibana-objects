@@ -8,6 +8,7 @@ Just a place to toss saved searches, visualizations, alerts, etc...
 |Crawl Logs Dashboard.ndjson| Dashboard Enterprise Search App Search Crawler Logs|Import, jump over to Dashboards, Open "Crawl Dashboard - 1"| 8.3.0|
 |ilm_rollover_dates.ndjson|ILM Rollover Rates |Data view and example heatmap showing rollover frequency per alias/datastream [source gist](https://gist.github.com/rseldner/57517403ca9255576a0651e91a83fff8)|8.8+|
 |kibana_analytics_field_usage.ndjson|Kibana Analytics Field Usage|data view and example dashboard field usage per saved object [source gist](https://gist.github.com/rseldner/ce239132959946888e790818104a5da8). see [kibana_analytics_field_usage.md](https://github.com/rseldner/kibana-objects/blob/main/kibana_analytics_field_usage.md) for details.  |8.19+|
+|ece_disk_io_dashboard.ndjson|ECE Disk IO Dashboard v0.5|Allocator disk I/O (`system.diskio.iostat.*`, CPU iowait, load) from the ECE logging-and-metrics cluster, split per `agent.hostname`. Legacy line visualizations with a single threshold line each; Lens conversion and revised warning/critical thresholds still pending. Import, then open "ECE - Disk IO Dashboard v0.5". [source gist](https://gist.github.com/rseldner/870f52515fd41eb8838f50caa3842158)|7.17 (ECE 3.7.3 L&M); untested on ECE 3.8+ / 8.x|
 
 # Screenshots
 
