@@ -43,3 +43,12 @@ ILM Rollover Rates:
 <img width="1098" height="523" alt="image" src="https://github.com/user-attachments/assets/a7924dfb-f652-417a-8a3b-16e1d72e7225" />
 
 </details>
+
+<details>
+  <summary>
+ECE Disk IO Dashboard v0.6 (Lens) (synthetic data, Kibana 8.19.23)
+      </summary>
+
+![ECE Disk IO Dashboard v0.6 (Lens)](images/ece_disk_io_dashboard_lens.png)
+
+</details>
